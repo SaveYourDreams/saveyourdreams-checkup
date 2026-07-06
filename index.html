@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Check-up Finanziario | Salva i Tuoi Sogni</title>
+  <meta name="description" content="Calcola il tuo patrimonio netto, dividi il tuo stipendio con il metodo 65/20/15 e scopri la tua prossima priorità finanziaria con Atlas." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <a class="brand" href="#top" aria-label="Salva i Tuoi Sogni">
+        <img src="images/logo.jpeg" alt="Logo Salva i Tuoi Sogni" class="brand-logo" />
+        <div>
+          <strong>Salva i Tuoi Sogni</strong>
+          <span>Decidi. Pianifica. Realizza.</span>
+        </div>
+      </a>
+      <a class="nav-link" href="https://www.instagram.com/saveyourdreams.it?igsh=MW42M2hudnhuMXNpYQ==" target="_blank" rel="noopener">@saveyourdreams.it</a>
+    </nav>
+
+    <section class="hero-grid" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Check-up finanziario gratuito</p>
+        <h1>Misura la tua solidità finanziaria.</h1>
+        <p class="subtitle">Calcola il tuo patrimonio netto, ripartisci il tuo stipendio con il metodo 65/20/15 e individua la prossima priorità da affrontare con metodo.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#checkup">Fai il check-up</a>
+          <a class="button secondary" href="#come-funziona">Come funziona</a>
+        </div>
+        <p class="small-note">Strumento educativo. Non è consulenza finanziaria personalizzata.</p>
+      </div>
+
+      <aside class="atlas-card" aria-label="Atlas, guida di Salva i Tuoi Sogni">
+        <div class="atlas-image-wrap">
+          <img src="images/atlas-landing.jpeg" alt="Atlas, personaggio guida di Salva i Tuoi Sogni" class="atlas-image" />
+        </div>
+        <div class="atlas-text">
+          <p class="eyebrow">Atlas ti guida</p>
+          <h2>Scelte concrete. Risultati reali.</h2>
+          <p>Disciplina, pianificazione e azione: il check-up trasforma numeri sparsi in una direzione chiara.</p>
+        </div>
+      </aside>
+    </section>
+  </header>
+
+  <main>
+    <section id="come-funziona" class="section intro-section">
+      <div class="section-title">
+        <p class="eyebrow">Metodo semplice</p>
+        <h2>Tre passaggi. Un risultato chiaro.</h2>
+      </div>
+      <div class="steps">
+        <article>
+          <span>01</span>
+          <h3>Patrimonio netto</h3>
+          <p>Somma ciò che possiedi e sottrai ciò che devi. Ottieni una fotografia reale da cui partire.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Metodo 65/20/15</h3>
+          <p>Dividi il netto mensile tra essenziali, vita e futuro finanziario.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Priorità Atlas</h3>
+          <p>Capisci se concentrarti su debiti, fondo emergenza o crescita del tuo futuro finanziario.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="checkup" class="section calculator-section">
+      <div class="section-title narrow">
+        <p class="eyebrow">Inserisci i dati</p>
+        <h2>Il tuo check-up</h2>
+        <p>Usa valori stimati. L’obiettivo non è la perfezione al centesimo: è vedere la direzione.</p>
+      </div>
+
+      <form id="financeForm" class="calculator" novalidate>
+        <fieldset>
+          <legend>1. Quello che possiedi</legend>
+          <div class="field-grid">
+            <label><span class="label-title">Liquidità su conto / contanti <span class="info-tip" tabindex="0" aria-label="Soldi disponibili subito: conto corrente, contanti, carte prepagate o altri fondi facilmente usabili.">i</span></span>
+              <input type="number" id="cash" min="0" step="10" placeholder="es. 3000" />
+            </label>
+            <label><span class="label-title">Investimenti / risparmi vincolati <span class="info-tip" tabindex="0" aria-label="Somma indicativa di investimenti, buoni, depositi vincolati o altri risparmi non immediatamente usati per le spese quotidiane.">i</span></span>
+              <input type="number" id="investments" min="0" step="10" placeholder="es. 5000" />
+            </label>
+            <label><span class="label-title">Beni rilevanti stimati <span class="info-tip" tabindex="0" aria-label="Valore realistico di beni importanti che potresti vendere: auto, moto, attrezzature, oggetti di valore. Evita stime gonfiate.">i</span></span>
+              <input type="number" id="assets" min="0" step="10" placeholder="es. 2000" />
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>2. Quello che devi</legend>
+          <div class="field-grid">
+            <label><span class="label-title">Debiti totali / finanziamenti <span class="info-tip" tabindex="0" aria-label="Totale ancora da restituire: prestiti, rate, carta revolving, finanziamenti, debiti personali. Se hai un mutuo, puoi inserirlo solo se vuoi includere anche il valore della casa tra i beni.">i</span></span>
+              <input type="number" id="debts" min="0" step="10" placeholder="es. 4000" />
+            </label>
+            <label><span class="label-title">Rata mensile debiti <span class="info-tip" tabindex="0" aria-label="Quanto paghi ogni mese per prestiti, rate, finanziamenti o carte. Serve per capire il peso dei debiti sul tuo stipendio.">i</span></span>
+              <input type="number" id="debtPayment" min="0" step="10" placeholder="es. 180" />
+            </label>
+            <label><span class="label-title">Hai debiti ad alto interesse? <span class="info-tip" tabindex="0" aria-label="Esempi: carta revolving, prestiti costosi, finanziamenti al consumo con interessi elevati. Se non sei sicuro, lascia No / non so.">i</span></span>
+              <select id="badDebt">
+                <option value="no">No / non so</option>
+                <option value="yes">Sì</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>3. Stipendio e fondo emergenza</legend>
+          <div class="field-grid">
+            <label><span class="label-title">Stipendio netto mensile <span class="info-tip" tabindex="0" aria-label="La cifra che ti entra realmente ogni mese dopo tasse e trattenute. Se hai entrate variabili, usa una media prudente degli ultimi 3-6 mesi.">i</span></span>
+              <input type="number" id="income" min="0" step="10" placeholder="es. 1600" required />
+            </label>
+            <label><span class="label-title">Spese essenziali mensili stimate <span class="info-tip" tabindex="0" aria-label="Spese necessarie: affitto o mutuo, bollette, cibo, trasporti, assicurazioni, rate obbligatorie. Non includere sfizi o spese evitabili.">i</span></span>
+              <input type="number" id="essentialExpenses" min="0" step="10" placeholder="es. 950" />
+            </label>
+            <label><span class="label-title">Hai un fondo emergenza? <span class="info-tip" tabindex="0" aria-label="Soldi separati e disponibili per imprevisti. Ideale: almeno 3-6 mesi di spese essenziali, non soldi investiti o difficili da usare subito.">i</span></span>
+              <select id="emergencyFund">
+                <option value="no">No</option>
+                <option value="partial">In parte</option>
+                <option value="yes">Sì, almeno 3-6 mesi</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+
+        <button class="button primary full" type="submit">Calcola il risultato</button>
+        <p id="formError" class="form-error" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="resultSection" class="section result-section hidden" aria-live="polite">
+      <div class="result-card" id="screenshotBox">
+        <div class="result-topline">
+          <img src="images/logo.jpeg" alt="Logo Salva i Tuoi Sogni" />
+          <div>
+            <p class="eyebrow">Risultato check-up</p>
+            <h2>La tua fotografia finanziaria</h2>
+          </div>
+        </div>
+
+        <div class="score-row">
+          <div>
+            <span>Patrimonio netto stimato</span>
+            <strong id="netWorth">0 €</strong>
+          </div>
+          <div>
+            <span>Prossimo controllo consigliato</span>
+            <strong id="nextCheck">—</strong>
+          </div>
+        </div>
+
+        <div class="allocation">
+          <h3>Metodo 65/20/15</h3>
+          <div class="allocation-grid">
+            <div><span>Essenziali 65%</span><strong id="essentials">0 €</strong></div>
+            <div><span>Vita 20%</span><strong id="lifestyle">0 €</strong></div>
+            <div><span>Futuro 15%</span><strong id="future">0 €</strong></div>
+          </div>
+        </div>
+
+        <div class="priority-box">
+          <span>Priorità suggerita da Atlas</span>
+          <h3 id="priorityTitle">—</h3>
+          <p id="priorityText">—</p>
+        </div>
+
+        <div class="screenshot-note">
+          <strong>📸 Fai uno screenshot del tuo risultato.</strong>
+          <p>Torna tra 90 giorni e rifai il check-up. Il vero obiettivo non è ottenere un punteggio perfetto oggi, ma vedere la tua situazione migliorare nel tempo. Atlas ti aspetterà qui per il prossimo controllo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section support-section">
+      <div class="support-card">
+        <div>
+          <p class="eyebrow">Progetto gratuito</p>
+          <h2>Ti è stato utile?</h2>
+          <p>Segui la pagina per altri contenuti pratici su risparmio, abitudini e gestione dei soldi. Se vuoi supportare il progetto, puoi offrire un caffè.</p>
+        </div>
+        <div class="support-actions">
+          <a class="button primary" href="https://www.instagram.com/saveyourdreams.it?igsh=MW42M2hudnhuMXNpYQ==" target="_blank" rel="noopener">Segui su Instagram</a>
+          <a class="button secondary" href="https://ko-fi.com/saveyourdreamsit59612" target="_blank" rel="noopener">Supporta su Ko-fi</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section disclaimer">
+      <p><strong>Nota importante:</strong> questo strumento ha finalità educative e informative. Non fornisce raccomandazioni personalizzate, non indica prodotti finanziari specifici e non sostituisce il parere di un professionista qualificato.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
